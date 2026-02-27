@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1700754092 source:c:\users\user\desktop\implementation of scale join algo\scale_join_algo\main.cpp
+	<iostream>
+	<vector>
+	<thread>
+	<chrono>
+	<unordered_map>
+	<mutex>
+
